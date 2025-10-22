@@ -1,0 +1,24 @@
+=====EXAM-20/10/25=====
+
+create table patient_entry(
+    id int not null auto_increment,
+    name varchar(250),
+    age int(50),
+    address varchar(300),
+    gender_id int(50),
+    phone int(50),
+    description varchar(300),
+    primary key (id)
+)
+
+
+
+create table gender(
+    id int not null auto_increment,
+    name varchar(50),
+    primary key (id)
+)
+
+=====CLOSE=====
+
+
